@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 91,045 · **Forks**: 5,624 · **Open issues**: 6,009 · **Contributors**: 357
+- **Stars**: 91,120 · **Forks**: 5,631 · **Open issues**: 6,012 · **Contributors**: 357
 
 ## Totals (cumulative)
 
-- **Releases**: 490 · **Merged PRs**: 2954 · **Open PRs**: 16 · **Closed issues**: 5619 · **Open issues**: 390 · **Commits**: 8237
+- **Releases**: 490 · **Merged PRs**: 2954 · **Open PRs**: 17 · **Closed issues**: 5621 · **Open issues**: 391 · **Commits**: 8237
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 5 | 1 | 2 | 10 | 14 |
-| last60d | 2026-10-01 | 6 | 17 | 3 | 17 | 25 | 31 |
-| 90d | 2026-09-01 | 10 | 23 | 3 | 30 | 33 | 48 |
-| last180d | 2026-06-03 | 21 | 71 | 6 | 74 | 49 | 112 |
-| 360d | 2025-12-05 | 36 | 138 | 10 | 166 | 69 | 237 |
-| last720d | 2024-12-10 | 100 | 370 | 15 | 382 | 114 | 664 |
+| 30d | 2026-11-01 | 0 | 5 | 2 | 4 | 11 | 14 |
+| last60d | 2026-10-02 | 6 | 17 | 4 | 18 | 26 | 31 |
+| 90d | 2026-09-02 | 10 | 23 | 4 | 32 | 34 | 48 |
+| last180d | 2026-06-04 | 21 | 71 | 7 | 75 | 50 | 112 |
+| 360d | 2025-12-06 | 36 | 138 | 11 | 168 | 70 | 237 |
+| last720d | 2024-12-11 | 100 | 370 | 16 | 384 | 115 | 662 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for syncthing lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:45:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:24:21Z._
