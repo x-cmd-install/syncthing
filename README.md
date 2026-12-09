@@ -14,11 +14,11 @@ x install syncthing
 
 ## Code insight
 
-Total: **182,316** lines of code across **671** files in the top 5 languages.
+Total: **182,345** lines of code across **671** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 93,687 | 11,630 | 16,253 | 548 |
+| Go | 93,716 | 11,630 | 16,256 | 548 |
 | JavaScript | 40,167 | 22,378 | 7,584 | 37 |
 | Json | 27,149 | 0 | 0 | 58 |
 | Css | 10,614 | 182 | 325 | 13 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 91,488 · **Forks**: 5,659 · **Open issues**: 6,021 · **Contributors**: 357
+- **Stars**: 91,562 · **Forks**: 5,662 · **Open issues**: 6,022 · **Contributors**: 357
 
 ## Totals (cumulative)
 
-- **Releases**: 492 · **Merged PRs**: 2956 · **Open PRs**: 17 · **Closed issues**: 5626 · **Open issues**: 395 · **Commits**: 8242
+- **Releases**: 492 · **Merged PRs**: 2957 · **Open PRs**: 18 · **Closed issues**: 5628 · **Open issues**: 394 · **Commits**: 8243
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 7 | 1 | 8 | 14 | 18 |
-| last60d | 2026-10-09 | 6 | 13 | 3 | 18 | 28 | 30 |
-| 90d | 2026-09-09 | 11 | 25 | 4 | 33 | 37 | 47 |
-| last180d | 2026-06-11 | 23 | 70 | 7 | 78 | 54 | 110 |
-| 360d | 2025-12-13 | 38 | 138 | 11 | 170 | 73 | 239 |
-| last720d | 2024-12-18 | 100 | 369 | 16 | 381 | 119 | 659 |
+| 30d | 2026-11-09 | 2 | 8 | 2 | 10 | 13 | 19 |
+| last60d | 2026-10-10 | 6 | 14 | 4 | 20 | 27 | 31 |
+| 90d | 2026-09-10 | 11 | 26 | 5 | 35 | 36 | 48 |
+| last180d | 2026-06-12 | 23 | 70 | 8 | 79 | 53 | 111 |
+| 360d | 2025-12-14 | 38 | 139 | 12 | 172 | 72 | 240 |
+| last720d | 2024-12-19 | 100 | 368 | 17 | 382 | 118 | 659 |
 
 ## Release assets
 
@@ -105,25 +105,6 @@ Lowest-scoring checks:
 | [syncthing_2.2.0_armel.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armel.deb) | 13.0 MiB | `other` |
 | [syncthing_2.2.0_armhf.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armhf.deb) | 13.0 MiB | `runtime/deb/armhf` |
 
-## Distribution status
-
-Reported by **203** distros on [repology.org](https://repology.org/project/syncthing). **78** are ✅ on the latest upstream release, **102** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.1.6` | ⚠️ outdated |
-| Debian 14 | `2.1.6` | ⚠️ outdated |
-| Debian 13 | `1.29.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.29.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.2` | ⚠️ outdated |
-| Arch | `2.1.7` | ✅ latest |
-| Homebrew | `2.1.7` | ✅ latest |
-| Fedora rawhide | `2.1.7` | ✅ latest |
-| Nix unstable | `2.1.7` | ✅ latest |
-| Void | `2.1.7` | ✅ latest |
-| Alpine edge | `2.1.7` | ✅ latest |
-| openSUSE Tumbleweed | `2.1.7` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for syncthing lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `syncthing` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -133,4 +114,4 @@ Install metadata for syncthing lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:12:27Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:40:31Z._
