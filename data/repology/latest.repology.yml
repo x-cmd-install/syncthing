@@ -1,82 +1,29 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing-relaysrv
-  visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Relay server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: manjaro_unstable
+- repo: manjaro_stable
   subrepo: extra
   srcname: syncthing
   binname: syncthing
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1
-  status: newest
+  status: outdated
   summary: Open Source Continuous Replication / Cluster Synchronization Thing
   licenses:
     - MPL-2.0
-- repo: manjaro_unstable
+- repo: manjaro_testing
   subrepo: extra
   srcname: syncthing
-  binname: syncthing-discosrv
-  visiblename: syncthing-discosrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Discovery server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: nix_stable_24_05
-  srcname: syncthing
-  visiblename: syncthing
-  version: 1.27.7
-  origversion: null
-  status: outdated
-  summary: Open Source Continuous File Synchronization
-  maintainers:
-    - ioannis.koutras@gmail.com
-    - peter@hoeg.com
-  licenses:
-    - MPL-2.0
-- repo: arch
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing-discosrv
-  visiblename: syncthing-discosrv
+  binname: syncthing-relaysrv
+  visiblename: syncthing-relaysrv
   version: 2.1.7
   origversion: 2.1.7-2
-  status: newest
-  summary: Discovery server for Syncthing
+  status: outdated
+  summary: Relay server for Syncthing
   licenses:
     - MPL-2.0
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: syncthing
-  binnames:
-    - golang-github-syncthing-syncthing-dev
-    - syncthing
-    - syncthing-relaysrv
-    - syncthing-discosrv
-  visiblename: syncthing
-  version: 2.1.6
-  origversion: 2.1.6~ds1-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - aviau@debian.org
-    - creekorful@debian.org
-    - felix@debian.org
-  categories:
-    - utils
 - repo: aerynos
   srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Continuous file synchronization program
@@ -134,18 +81,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MPL-2.0
-- repo: nix_stable_24_05
-  srcname: syncthing-discovery
-  visiblename: syncthing-discovery
-  version: 1.27.7
-  origversion: null
-  status: outdated
-  summary: Open Source Continuous File Synchronization
-  maintainers:
-    - ioannis.koutras@gmail.com
-    - peter@hoeg.com
-  licenses:
-    - MPL-2.0
 - repo: alpine_3_20
   subrepo: community
   srcname: syncthing
@@ -465,7 +400,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - sertonix@posteo.net
@@ -478,7 +413,7 @@
   visiblename: syncthing-doc
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (documentation)
   maintainers:
     - sertonix@posteo.net
@@ -491,7 +426,7 @@
   visiblename: syncthing-nftrules
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (nftables ruleset)
   maintainers:
     - sertonix@posteo.net
@@ -504,7 +439,7 @@
   visiblename: syncthing-openrc
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (OpenRC init scripts)
   maintainers:
     - sertonix@posteo.net
@@ -517,7 +452,7 @@
   visiblename: syncthing-systemd
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (systemd files)
   maintainers:
     - sertonix@posteo.net
@@ -530,7 +465,7 @@
   visiblename: syncthing-utils
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Syncthing server utilities
   maintainers:
     - sertonix@posteo.net
@@ -543,7 +478,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - sertonix@posteo.net
@@ -556,7 +491,7 @@
   visiblename: syncthing-doc
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (documentation)
   maintainers:
     - sertonix@posteo.net
@@ -569,7 +504,7 @@
   visiblename: syncthing-nftrules
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (nftables ruleset)
   maintainers:
     - sertonix@posteo.net
@@ -582,7 +517,7 @@
   visiblename: syncthing-openrc
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (OpenRC init scripts)
   maintainers:
     - sertonix@posteo.net
@@ -595,7 +530,7 @@
   visiblename: syncthing-systemd
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization (systemd files)
   maintainers:
     - sertonix@posteo.net
@@ -608,10 +543,21 @@
   visiblename: syncthing-utils
   version: 2.1.7
   origversion: 2.1.7-r0
-  status: newest
+  status: outdated
   summary: Syncthing server utilities
   maintainers:
     - sertonix@posteo.net
+  licenses:
+    - MPL-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing-discosrv
+  visiblename: syncthing-discosrv
+  version: 2.1.7
+  origversion: 2.1.7-2
+  status: outdated
+  summary: Discovery server for Syncthing
   licenses:
     - MPL-2.0
 - repo: alt_p11
@@ -642,7 +588,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-alt1
-  status: newest
+  status: outdated
   summary: FOSS Continuous File Synchronisation
   maintainers:
     - antohami@altlinux.org
@@ -665,31 +611,42 @@
 - repo: arch
   subrepo: extra
   srcname: syncthing
-  binname: syncthing-relaysrv
-  visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7-2
+  binname: syncthing
+  visiblename: syncthing
+  version: 2.2.0
+  origversion: 2.2.0-1
   status: newest
-  summary: Relay server for Syncthing
+  summary: Open Source Continuous Replication / Cluster Synchronization Thing
   licenses:
     - MPL-2.0
 - repo: arch
   subrepo: extra
   srcname: syncthing
-  binname: syncthing
-  visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-2
+  binname: syncthing-discosrv
+  visiblename: syncthing-discosrv
+  version: 2.2.0
+  origversion: 2.2.0-1
   status: newest
-  summary: Open Source Continuous Replication / Cluster Synchronization Thing
+  summary: Discovery server for Syncthing
+  licenses:
+    - MPL-2.0
+- repo: arch
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing-relaysrv
+  visiblename: syncthing-relaysrv
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
+  summary: Relay server for Syncthing
   licenses:
     - MPL-2.0
 - repo: aur
   srcname: syncthing-bin
   binname: syncthing-bin
   visiblename: syncthing-bin
-  version: 2.1.7
-  origversion: 2.1.7-1
+  version: 2.2.0
+  origversion: 2.2.0-1
   status: newest
   summary: 'Open Source Continuous Replication / Cluster Synchronization Thing: binary.'
   maintainers:
@@ -733,36 +690,36 @@
   licenses:
     - MPL-2.0
 - repo: artix
-  subrepo: world
-  srcname: syncthing
-  binname: syncthing-discosrv
-  visiblename: syncthing-discosrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Discovery server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: artix
-  subrepo: world
-  srcname: syncthing
-  binname: syncthing-relaysrv
-  visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Relay server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: artix
-  subrepo: world
+  subrepo: galaxy
   srcname: syncthing
   binname: syncthing
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1
-  status: newest
+  status: outdated
   summary: Open Source Continuous Replication / Cluster Synchronization Thing
+  licenses:
+    - MPL-2.0
+- repo: artix
+  subrepo: galaxy
+  srcname: syncthing
+  binname: syncthing-relaysrv
+  visiblename: syncthing-relaysrv
+  version: 2.1.7
+  origversion: 2.1.7-1
+  status: outdated
+  summary: Relay server for Syncthing
+  licenses:
+    - MPL-2.0
+- repo: artix
+  subrepo: galaxy
+  srcname: syncthing
+  binname: syncthing-discosrv
+  visiblename: syncthing-discosrv
+  version: 2.1.7
+  origversion: 2.1.7-1
+  status: outdated
+  summary: Discovery server for Syncthing
   licenses:
     - MPL-2.0
 - repo: carbs
@@ -782,8 +739,8 @@
   srcname: syncthing
   binname: syncthing
   visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program
   licenses:
@@ -793,8 +750,8 @@
   srcname: syncthing
   binname: syncthing-dinit
   visiblename: syncthing-dinit
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (service files)
   licenses:
@@ -804,8 +761,8 @@
   srcname: syncthing
   binname: syncthing-discosrv
   visiblename: syncthing-discosrv
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (discovery server)
   licenses:
@@ -815,8 +772,8 @@
   srcname: syncthing
   binname: syncthing-discosrv-man
   visiblename: syncthing-discosrv-man
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (discovery server) (manual pages)
   licenses:
@@ -826,8 +783,8 @@
   srcname: syncthing
   binname: syncthing-man
   visiblename: syncthing-man
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (manual pages)
   licenses:
@@ -837,8 +794,8 @@
   srcname: syncthing
   binname: syncthing-relaysrv
   visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (relay server)
   licenses:
@@ -848,8 +805,8 @@
   srcname: syncthing
   binname: syncthing-relaysrv-doc
   visiblename: syncthing-relaysrv-doc
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (relay server) (documentation)
   licenses:
@@ -859,8 +816,8 @@
   srcname: syncthing
   binname: syncthing-relaysrv-man
   visiblename: syncthing-relaysrv-man
-  version: 2.1.7
-  origversion: 2.1.7-r0
+  version: 2.2.0
+  origversion: 2.2.0-r0
   status: newest
   summary: Continuous file synchronization program (relay server) (manual pages)
   licenses:
@@ -868,14 +825,14 @@
 - repo: chocolatey
   binname: syncthing
   visiblename: Syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized.
 - repo: chromebrew
   srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: An application that lets you synchronize your files across multiple devices
@@ -930,7 +887,52 @@
   visiblename: syncthing
   version: 2.1.6
   origversion: 2.1.6~ds1-2
-  status: outdated
+  status: legacy
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - creekorful@debian.org
+    - felix@debian.org
+  categories:
+    - utils
+- repo: homebrew
+  srcname: syncthing
+  visiblename: syncthing
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Open source continuous file synchronization application
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: syncthing
+  binnames:
+    - golang-github-syncthing-syncthing-dev
+    - syncthing
+    - syncthing-relaysrv
+    - syncthing-discosrv
+  visiblename: syncthing
+  version: 2.1.7
+  origversion: 2.1.7~ds1-1
+  status: legacy
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - creekorful@debian.org
+    - felix@debian.org
+  categories:
+    - utils
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: syncthing
+  binnames:
+    - golang-github-syncthing-syncthing-dev
+    - syncthing
+    - syncthing-relaysrv
+    - syncthing-discosrv
+  visiblename: syncthing
+  version: 2.2.0
+  origversion: 2.2.0~ds1-1
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
     - aviau@debian.org
@@ -956,6 +958,25 @@
     - creekorful@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: syncthing
+  binnames:
+    - golang-github-syncthing-syncthing-dev
+    - syncthing
+    - syncthing-relaysrv
+    - syncthing-discosrv
+  visiblename: syncthing
+  version: 2.2.0
+  origversion: 2.2.0~ds1-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - aviau@debian.org
+    - creekorful@debian.org
+    - felix@debian.org
+  categories:
+    - utils
 - repo: epel_10
   srcname: syncthing
   binnames:
@@ -966,7 +987,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1.el10_3
-  status: newest
+  status: outdated
   summary: Continuous File Synchronization
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
@@ -976,7 +997,7 @@
   subrepo: somasis
   srcname: net-p2p/syncthing
   visiblename: net-p2p/syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open-source continuous file synchronization daemon
@@ -984,23 +1005,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - net-p2p
-- repo: fedora_40
-  subrepo: release
-  srcname: syncthing
-  binnames:
-    - syncthing
-    - syncthing-tools
-    - syncthing-debuginfo
-    - syncthing-debugsource
-  visiblename: syncthing
-  version: 1.27.4
-  origversion: 1.27.4-2.fc40
-  status: legacy
-  summary: Continuous File Synchronization
-  licenses:
-    - MPL-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-3.0 AND ISC AND MIT AND OFL-1.1
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: syncthing
@@ -1016,6 +1020,34 @@
   summary: Continuous File Synchronization
   licenses:
     - MPL-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-3.0 AND ISC AND MIT AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
+  categories:
+    - Unspecified
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing
+  visiblename: syncthing
+  version: 2.1.7
+  origversion: 2.1.7-2
+  status: outdated
+  summary: Open Source Continuous Replication / Cluster Synchronization Thing
+  licenses:
+    - MPL-2.0
+- repo: fedora_40
+  subrepo: release
+  srcname: syncthing
+  binnames:
+    - syncthing
+    - syncthing-tools
+    - syncthing-debuginfo
+    - syncthing-debugsource
+  visiblename: syncthing
+  version: 1.27.4
+  origversion: 1.27.4-2.fc40
+  status: legacy
+  summary: Continuous File Synchronization
+  licenses:
+    - MPL-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-3.0 AND ISC AND MIT AND OFL-1.1
   categories:
     - Unspecified
 - repo: fedora_41
@@ -1104,7 +1136,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1.fc43
-  status: newest
+  status: outdated
   summary: Continuous File Synchronization
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
@@ -1138,12 +1170,34 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1.fc44
-  status: newest
+  status: outdated
   summary: Continuous File Synchronization
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
   categories:
     - Unspecified
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing
+  visiblename: syncthing
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
+  summary: Open Source Continuous Replication / Cluster Synchronization Thing
+  licenses:
+    - MPL-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing-discosrv
+  visiblename: syncthing-discosrv
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
+  summary: Discovery server for Syncthing
+  licenses:
+    - MPL-2.0
 - repo: fedora_45
   subrepo: release
   srcname: syncthing
@@ -1172,7 +1226,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1.fc45
-  status: newest
+  status: outdated
   summary: Continuous File Synchronization
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
@@ -1189,7 +1243,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1.fc46
-  status: newest
+  status: outdated
   summary: Continuous File Synchronization
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
@@ -1199,8 +1253,8 @@
   srcname: net/syncthing
   binname: syncthing
   visiblename: net/syncthing
-  version: 2.1.7
-  origversion: 2.1.7_2
+  version: 2.2.0
+  origversion: 2.2.0_1
   status: newest
   summary: Encrypted file sync tool
   maintainers:
@@ -1247,26 +1301,6 @@
     - Unlicense
   categories:
     - net-p2p
-- repo: liguros_stable
-  srcname: net-p2p/syncthing
-  visiblename: net-p2p/syncthing
-  version: 1.27.10
-  origversion: null
-  status: legacy
-  summary: Open Source Continuous File Synchronization
-  maintainers:
-    - mschiff@gentoo.org
-  licenses:
-    - Apache-2.0
-    - BSD
-    - BSD-2
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unlicense
-  categories:
-    - net-p2p
 - repo: gentoo
   srcname: net-p2p/syncthing
   visiblename: net-p2p/syncthing
@@ -1287,6 +1321,37 @@
     - Unlicense
   categories:
     - net-p2p
+- repo: gentoo
+  srcname: net-p2p/syncthing
+  visiblename: net-p2p/syncthing
+  version: 2.2.0
+  origversion: null
+  status: newest
+  summary: Open Source Continuous File Synchronization
+  maintainers:
+    - mschiff@gentoo.org
+  licenses:
+    - MPL-2.0
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - CC0-1.0
+    - ISC
+    - MIT
+    - Unlicense
+  categories:
+    - net-p2p
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing-relaysrv
+  visiblename: syncthing-relaysrv
+  version: 2.2.0
+  origversion: 2.2.0-1
+  status: newest
+  summary: Relay server for Syncthing
+  licenses:
+    - MPL-2.0
 - repo: gentoo
   srcname: net-p2p/syncthing
   visiblename: net-p2p/syncthing
@@ -1312,7 +1377,7 @@
   visiblename: net-p2p/syncthing
   version: 2.1.7
   origversion: null
-  status: newest
+  status: legacy
   summary: Open Source Continuous File Synchronization
   maintainers:
     - mschiff@gentoo.org
@@ -1338,16 +1403,9 @@
 - repo: homebrew
   srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
-  summary: Open source continuous file synchronization application
-- repo: homebrew
-  srcname: syncthing
-  visiblename: syncthing
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Open source continuous file synchronization application
 - repo: kali_rolling
   subrepo: main
@@ -1358,8 +1416,8 @@
     - syncthing-relaysrv
     - syncthing-discosrv
   visiblename: syncthing
-  version: 1.29.5
-  origversion: 1.29.5~ds1-5.1
+  version: 2.1.6
+  origversion: 2.1.6~ds1-2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -1417,17 +1475,26 @@
     - Unlicense
   categories:
     - net-p2p
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing
-  visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Open Source Continuous Replication / Cluster Synchronization Thing
+- repo: liguros_stable
+  srcname: net-p2p/syncthing
+  visiblename: net-p2p/syncthing
+  version: 1.27.10
+  origversion: null
+  status: legacy
+  summary: Open Source Continuous File Synchronization
+  maintainers:
+    - mschiff@gentoo.org
   licenses:
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - CC0-1.0
+    - ISC
+    - MIT
     - MPL-2.0
+    - Unlicense
+  categories:
+    - net-p2p
 - repo: liguros_stable
   srcname: net-p2p/syncthing
   visiblename: net-p2p/syncthing
@@ -1445,6 +1512,26 @@
     - ISC
     - MIT
     - MPL-2.0
+    - Unlicense
+  categories:
+    - net-p2p
+- repo: liguros_develop
+  srcname: net-p2p/syncthing
+  visiblename: net-p2p/syncthing
+  version: 2.2.0
+  origversion: null
+  status: newest
+  summary: Open Source Continuous File Synchronization
+  maintainers:
+    - mschiff@gentoo.org
+  licenses:
+    - MPL-2.0
+    - Apache-2.0
+    - BSD
+    - BSD-2
+    - CC0-1.0
+    - ISC
+    - MIT
     - Unlicense
   categories:
     - net-p2p
@@ -1513,7 +1600,7 @@
   visiblename: net-p2p/syncthing
   version: 2.1.7
   origversion: null
-  status: newest
+  status: legacy
   summary: Open Source Continuous File Synchronization
   maintainers:
     - mschiff@gentoo.org
@@ -1552,7 +1639,7 @@
   srcname: net/syncthing
   binname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open Source Continuous File Synchronization
@@ -1565,56 +1652,47 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: syncthing
-  binname: syncthing
+  binname: syncthing-relaysrv
+  visiblename: syncthing-relaysrv
+  version: 2.1.7
+  origversion: 2.1.7-1
+  status: outdated
+  summary: Relay server for Syncthing
+  licenses:
+    - MPL-2.0
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: syncthing
+  binname: syncthing-discosrv
+  visiblename: syncthing-discosrv
+  version: 2.1.7
+  origversion: 2.1.7-1
+  status: outdated
+  summary: Discovery server for Syncthing
+  licenses:
+    - MPL-2.0
+- repo: nix_stable_24_05
+  srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Open Source Continuous Replication / Cluster Synchronization Thing
+  version: 1.27.7
+  origversion: null
+  status: outdated
+  summary: Open Source Continuous File Synchronization
+  maintainers:
+    - ioannis.koutras@gmail.com
+    - peter@hoeg.com
   licenses:
     - MPL-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing-relaysrv
-  visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Relay server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing-discosrv
-  visiblename: syncthing-discosrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Discovery server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing-discosrv
-  visiblename: syncthing-discosrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Discovery server for Syncthing
-  licenses:
-    - MPL-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: syncthing
-  binname: syncthing-relaysrv
-  visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7-1
-  status: newest
-  summary: Relay server for Syncthing
+- repo: nix_stable_24_05
+  srcname: syncthing-discovery
+  visiblename: syncthing-discovery
+  version: 1.27.7
+  origversion: null
+  status: outdated
+  summary: Open Source Continuous File Synchronization
+  maintainers:
+    - ioannis.koutras@gmail.com
+    - peter@hoeg.com
   licenses:
     - MPL-2.0
 - repo: nix_stable_24_05
@@ -1742,7 +1820,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - ioannis.koutras@gmail.com
@@ -1751,43 +1829,43 @@
     - nivalux@github
   licenses:
     - MPL-2.0
-- repo: nix_stable_26_05
-  srcname: syncthing-discovery
-  visiblename: syncthing-discovery
-  version: 2.1.7
-  origversion: null
-  status: newest
-  summary: Open Source Continuous File Synchronization
-  maintainers:
-    - ioannis.koutras@gmail.com
-    - peter@hoeg.com
-    - zain@zkergaye.me
-    - nivalux@github
-  licenses:
-    - MPL-2.0
-- repo: openmandriva_rolling
+- repo: openmandriva_6_0
   subrepo: main/release
   srcname: syncthing
   binnames:
     - syncthing
     - syncthing-tools
   visiblename: syncthing
-  version: 2.1.6
-  origversion: 2.1.6-1
+  version: 1.29.2
+  origversion: 1.29.2-1
   status: outdated
-  summary: Continuous File Synchronisation
+  summary: Continuous File Synchronization
   maintainers:
-    - sezovr@gmail.com
+    - chrols@chrols.se
   licenses:
     - MPL-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-3.0 AND ISC AND MIT AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
   categories:
-    - Productivity/Networking/File-Sharing
+    - Unspecified
+- repo: nix_stable_26_05
+  srcname: syncthing-discovery
+  visiblename: syncthing-discovery
+  version: 2.1.7
+  origversion: null
+  status: outdated
+  summary: Open Source Continuous File Synchronization
+  maintainers:
+    - ioannis.koutras@gmail.com
+    - peter@hoeg.com
+    - zain@zkergaye.me
+    - nivalux@github
+  licenses:
+    - MPL-2.0
 - repo: nix_stable_26_05
   srcname: syncthing-relay
   visiblename: syncthing-relay
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - ioannis.koutras@gmail.com
@@ -1801,7 +1879,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - ioannis.koutras@gmail.com
@@ -1816,7 +1894,7 @@
   visiblename: syncthing-discovery
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - ioannis.koutras@gmail.com
@@ -1831,7 +1909,7 @@
   visiblename: syncthing-relay
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Open Source Continuous File Synchronization
   maintainers:
     - ioannis.koutras@gmail.com
@@ -1844,7 +1922,7 @@
 - repo: nix_unstable
   srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open Source Continuous File Synchronization
@@ -1859,7 +1937,7 @@
 - repo: nix_unstable
   srcname: syncthing-discovery
   visiblename: syncthing-discovery
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open Source Continuous File Synchronization
@@ -1874,7 +1952,7 @@
 - repo: nix_unstable
   srcname: syncthing-relay
   visiblename: syncthing-relay
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open Source Continuous File Synchronization
@@ -1899,23 +1977,23 @@
     - kn@openbsd.org
   categories:
     - net
-- repo: openmandriva_6_0
+- repo: openmandriva_rolling
   subrepo: main/release
   srcname: syncthing
   binnames:
     - syncthing
     - syncthing-tools
   visiblename: syncthing
-  version: 1.29.2
-  origversion: 1.29.2-1
+  version: 2.1.6
+  origversion: 2.1.6-1
   status: outdated
-  summary: Continuous File Synchronization
+  summary: Continuous File Synchronisation
   maintainers:
-    - chrols@chrols.se
+    - sezovr@gmail.com
   licenses:
     - MPL-2.0 AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-3.0 AND ISC AND MIT AND OFL-1.1 AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense)
   categories:
-    - Unspecified
+    - Productivity/Networking/File-Sharing
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: syncthing
@@ -1923,8 +2001,8 @@
     - syncthing
     - syncthing-tools
   visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-1
+  version: 2.2.0
+  origversion: 2.2.0-1
   status: newest
   summary: Continuous File Synchronisation
   maintainers:
@@ -1980,7 +2058,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: 2.1.7-1.1
-  status: newest
+  status: outdated
   summary: Continuous File Synchronisation
   licenses:
     - MPL-2.0
@@ -1994,8 +2072,8 @@
     - syncthing-debugsource
     - syncthing-relaysrv
   visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-389.5
+  version: 2.2.0
+  origversion: 2.2.0-391.2
   status: newest
   summary: Continuous File Synchronisation
   licenses:
@@ -2064,22 +2142,6 @@
     - george@sapk.in
   categories:
     - utils
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: syncthing
-  binnames:
-    - syncthing
-  visiblename: syncthing
-  version: 2.1.1
-  origversion: 2.1.1-1
-  status: outdated
-  summary: Continuous file synchronization program
-  maintainers:
-    - neurofreak@bk.ru
-  licenses:
-    - MIT
-  categories:
-    - Networking/File transfer
 - repo: openwrt_24_10_x86_64
   subrepo: packages
   srcname: feeds/packages/utils/syncthing
@@ -2144,8 +2206,8 @@
 - repo: pclinuxos
   srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7-1pclos2026
+  version: 2.2.0
+  origversion: 2.2.0-1pclos2026
   status: newest
   summary: Continuous file synchronization program across devices
   categories:
@@ -2167,7 +2229,7 @@
   binname: syncthing
   visiblename: net/syncthing
   version: 2.0.16
-  origversion: 2.0.16nb9
+  origversion: 2.0.16nb10
   status: outdated
   summary: Keeps directories in sync across hosts
   maintainers:
@@ -2179,7 +2241,7 @@
   binname: syncthing
   visiblename: net/syncthing
   version: 2.0.16
-  origversion: 2.0.16nb10
+  origversion: 2.0.16nb11
   status: outdated
   summary: Keeps directories in sync across hosts
   maintainers:
@@ -2239,8 +2301,8 @@
     - syncthing-relaysrv
     - syncthing-discosrv
   visiblename: syncthing
-  version: 1.29.5
-  origversion: 1.29.5~ds1-5.1
+  version: 2.1.6
+  origversion: 2.1.6~ds1-2
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -2253,7 +2315,7 @@
   srcname: syncthing
   binname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open Source Continuous File Synchronization
@@ -2261,6 +2323,22 @@
     - fallback-mnt-ravenports@repology
   categories:
     - net
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: syncthing
+  binnames:
+    - syncthing
+  visiblename: syncthing
+  version: 2.1.1
+  origversion: 2.1.1-1
+  status: outdated
+  summary: Continuous file synchronization program
+  maintainers:
+    - neurofreak@bk.ru
+  licenses:
+    - MIT
+  categories:
+    - Networking/File transfer
 - repo: rosa_13
   subrepo: contrib/release
   srcname: syncthing
@@ -2281,7 +2359,7 @@
   subrepo: main
   binname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   licenses:
@@ -2291,7 +2369,7 @@
   visiblename: network/syncthing
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - isaacyu@protonmail.com
   categories:
@@ -2302,7 +2380,7 @@
   visiblename: syncthing
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Syncthing is an open-source file synchronization client/server application
   maintainers:
     - alfi@getsol.us
@@ -2316,7 +2394,7 @@
   visiblename: syncthing-dbginfo
   version: 2.1.7
   origversion: null
-  status: newest
+  status: outdated
   summary: Debug symbols for syncthing
   maintainers:
     - alfi@getsol.us
@@ -2328,7 +2406,7 @@
   srcname: bin/sync/thing
   binname: bin/sync/thing
   visiblename: bin/sync/thing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   maintainers:
@@ -2339,7 +2417,7 @@
   srcname: bin/sync/thing
   binname: bin/sync/thing
   visiblename: bin/sync/thing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   maintainers:
@@ -2349,7 +2427,7 @@
 - repo: t2
   srcname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Open Source Continuous File Synchronization
@@ -2363,7 +2441,7 @@
   srcname: syncthing
   binname: syncthing
   visiblename: syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: Decentralized file synchronization
@@ -2500,32 +2578,13 @@
     - felix@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: syncthing
-  binnames:
-    - golang-github-syncthing-syncthing-dev
-    - syncthing
-    - syncthing-relaysrv
-    - syncthing-discosrv
-  visiblename: syncthing
-  version: 2.1.6
-  origversion: 2.1.6~ds1-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - aviau@debian.org
-    - creekorful@debian.org
-    - felix@debian.org
-  categories:
-    - universe/misc
 - repo: void_x86_64
   subrepo: x86_64
   srcname: syncthing
   binname: syncthing
   visiblename: syncthing
-  version: 2.1.7
-  origversion: 2.1.7_1
+  version: 2.2.0
+  origversion: 2.2.0_1
   status: newest
   summary: Open Source Continuous File Synchronization
   maintainers:
@@ -2537,8 +2596,8 @@
   srcname: syncthing
   binname: syncthing-discosrv
   visiblename: syncthing-discosrv
-  version: 2.1.7
-  origversion: 2.1.7_1
+  version: 2.2.0
+  origversion: 2.2.0_1
   status: newest
   summary: Open Source Continuous File Synchronization - discovery server
   maintainers:
@@ -2550,8 +2609,8 @@
   srcname: syncthing
   binname: syncthing-inotify
   visiblename: syncthing-inotify
-  version: 2.1.7
-  origversion: 2.1.7_1
+  version: 2.2.0
+  origversion: 2.2.0_1
   status: newest
   summary: Inotify file watcher for Syncthing (transitional dummy package)
   maintainers:
@@ -2563,8 +2622,8 @@
   srcname: syncthing
   binname: syncthing-relaysrv
   visiblename: syncthing-relaysrv
-  version: 2.1.7
-  origversion: 2.1.7_1
+  version: 2.2.0
+  origversion: 2.2.0_1
   status: newest
   summary: Open Source Continuous File Synchronization - relay server
   maintainers:
@@ -2574,20 +2633,20 @@
 - repo: wikidata
   srcname: Q17089344
   visiblename: Syncthing
-  version: 2.1.7
+  version: 2.2.0
   origversion: null
   status: newest
   summary: open source continuous file synchronization software
   licenses:
     - Mozilla Public License, version 2.0
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: syncthing
   binnames:
     - golang-github-syncthing-syncthing-dev
     - syncthing
-    - syncthing-relaysrv
     - syncthing-discosrv
+    - syncthing-relaysrv
   visiblename: syncthing
   version: 1.12.1
   origversion: 1.12.1~ds1-4
@@ -2596,7 +2655,7 @@
     - pkg-go-maintainers@lists.alioth.debian.org
     - aviau@debian.org
   categories:
-    - utils
+    - devel
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -2691,6 +2750,24 @@
   categories:
     - utils
   vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: syncthing
+  binnames:
+    - golang-github-syncthing-syncthing-dev
+    - syncthing
+    - syncthing-relaysrv
+    - syncthing-discosrv
+  visiblename: syncthing
+  version: 1.12.1
+  origversion: 1.12.1~ds1-4
+  status: outdated
+  maintainers:
+    - pkg-go-maintainers@lists.alioth.debian.org
+    - aviau@debian.org
+  categories:
+    - utils
+  vulnerable: true
 - repo: gobolinux
   srcname: Syncthing
   visiblename: Syncthing
@@ -2732,24 +2809,6 @@
   categories:
     - utils
   vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: syncthing
-  binnames:
-    - golang-github-syncthing-syncthing-dev
-    - syncthing
-    - syncthing-discosrv
-    - syncthing-relaysrv
-  visiblename: syncthing
-  version: 1.12.1
-  origversion: 1.12.1~ds1-4
-  status: outdated
-  maintainers:
-    - pkg-go-maintainers@lists.alioth.debian.org
-    - aviau@debian.org
-  categories:
-    - devel
-  vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
   srcname: syncthing
@@ -2789,24 +2848,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_20_04
-  subrepo: focal-updates/universe
-  srcname: syncthing
-  binnames:
-    - golang-github-syncthing-syncthing-dev
-    - syncthing
-    - syncthing-relaysrv
-    - syncthing-discosrv
-  visiblename: syncthing
-  version: 1.1.4
-  origversion: 1.1.4~ds1-4ubuntu1.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - aviau@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: syncthing
   binnames:
@@ -2817,6 +2858,24 @@
   visiblename: syncthing
   version: 1.1.4
   origversion: 1.1.4~ds1-4ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - aviau@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
+  srcname: syncthing
+  binnames:
+    - golang-github-syncthing-syncthing-dev
+    - syncthing
+    - syncthing-relaysrv
+    - syncthing-discosrv
+  visiblename: syncthing
+  version: 1.1.4
+  origversion: 1.1.4~ds1-4ubuntu1.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
