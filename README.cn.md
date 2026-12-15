@@ -48,7 +48,7 @@ x install syncthing
 
 ## 流行度
 
-- **Star**: 91,715 · **Fork**: 5,670 · **开放 issue**: 6,033 · **贡献者**: 358
+- **Star**: 91,727 · **Fork**: 5,678 · **开放 issue**: 6,033 · **贡献者**: 358
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install syncthing
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 16 | 3 | 17 | 14 | 27 |
-| last60d | 2026-10-15 | 5 | 21 | 5 | 27 | 27 | 35 |
-| 90d | 2026-09-15 | 11 | 32 | 6 | 41 | 37 | 56 |
-| last180d | 2026-06-17 | 21 | 75 | 9 | 83 | 55 | 116 |
-| 360d | 2025-12-19 | 38 | 145 | 13 | 177 | 73 | 244 |
-| last720d | 2024-12-24 | 100 | 375 | 18 | 389 | 120 | 658 |
+| 30d | 2026-11-15 | 2 | 16 | 3 | 17 | 13 | 27 |
+| last60d | 2026-10-16 | 5 | 21 | 5 | 27 | 27 | 35 |
+| 90d | 2026-09-16 | 10 | 32 | 6 | 39 | 37 | 56 |
+| last180d | 2026-06-18 | 21 | 75 | 9 | 81 | 55 | 116 |
+| 360d | 2025-12-20 | 38 | 145 | 13 | 176 | 73 | 244 |
+| last720d | 2024-12-25 | 100 | 375 | 18 | 388 | 120 | 658 |
 
 ## Release 资产
 
@@ -105,6 +105,25 @@ x install syncthing
 | [syncthing_2.2.0_armel.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armel.deb) | 13.0 MiB | `other` |
 | [syncthing_2.2.0_armhf.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armhf.deb) | 13.0 MiB | `runtime/deb/armhf` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/syncthing) 上共有 **206** 个发行版报告此项目。**43** 个 ✅ 已是最新上游版本，**136** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.1.6` | 🪦 legacy |
+| Debian 14 | `2.1.6` | ⚠️ outdated |
+| Debian 13 | `1.29.5` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.29.5` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.27.2` | ⚠️ outdated |
+| Arch | `2.2.0` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `2.1.7` | ⚠️ outdated |
+| Nix unstable | `2.2.0` | ✅ latest |
+| Void | `2.2.0` | ✅ latest |
+| Alpine edge | `2.1.7` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.1.7` | ⚠️ outdated |
+
 ## 改进这些数据
 
 syncthing 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `syncthing` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -114,4 +133,4 @@ syncthing 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:19:38Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:53:49Z._
