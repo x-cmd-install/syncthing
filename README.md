@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 91,727 · **Forks**: 5,678 · **Open issues**: 6,033 · **Contributors**: 358
+- **Stars**: 91,781 · **Forks**: 5,682 · **Open issues**: 6,033 · **Contributors**: 358
 
 ## Totals (cumulative)
 
-- **Releases**: 492 · **Merged PRs**: 2965 · **Open PRs**: 19 · **Closed issues**: 5636 · **Open issues**: 397 · **Commits**: 8253
+- **Releases**: 492 · **Merged PRs**: 2965 · **Open PRs**: 20 · **Closed issues**: 5636 · **Open issues**: 397 · **Commits**: 8253
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 16 | 3 | 17 | 13 | 27 |
-| last60d | 2026-10-16 | 5 | 21 | 5 | 27 | 27 | 35 |
-| 90d | 2026-09-16 | 10 | 32 | 6 | 39 | 37 | 56 |
-| last180d | 2026-06-18 | 21 | 75 | 9 | 81 | 55 | 116 |
-| 360d | 2025-12-20 | 38 | 145 | 13 | 176 | 73 | 244 |
-| last720d | 2024-12-25 | 100 | 375 | 18 | 388 | 120 | 658 |
+| 30d | 2026-11-17 | 2 | 16 | 4 | 17 | 12 | 27 |
+| last60d | 2026-10-18 | 5 | 19 | 6 | 26 | 27 | 35 |
+| 90d | 2026-09-18 | 10 | 30 | 7 | 38 | 36 | 56 |
+| last180d | 2026-06-20 | 21 | 75 | 10 | 81 | 55 | 116 |
+| 360d | 2025-12-22 | 38 | 143 | 14 | 174 | 73 | 244 |
+| last720d | 2024-12-27 | 100 | 372 | 19 | 387 | 120 | 658 |
 
 ## Release assets
 
@@ -105,25 +105,6 @@ Lowest-scoring checks:
 | [syncthing_2.2.0_armel.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armel.deb) | 13.0 MiB | `other` |
 | [syncthing_2.2.0_armhf.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armhf.deb) | 13.0 MiB | `runtime/deb/armhf` |
 
-## Distribution status
-
-Reported by **206** distros on [repology.org](https://repology.org/project/syncthing). **43** are ✅ on the latest upstream release, **136** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.1.6` | 🪦 legacy |
-| Debian 14 | `2.1.6` | ⚠️ outdated |
-| Debian 13 | `1.29.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.29.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.2` | ⚠️ outdated |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `2.1.7` | ⚠️ outdated |
-| Nix unstable | `2.2.0` | ✅ latest |
-| Void | `2.2.0` | ✅ latest |
-| Alpine edge | `2.1.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.1.7` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for syncthing lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `syncthing` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -133,4 +114,4 @@ Install metadata for syncthing lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:53:48Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:09:12Z._
