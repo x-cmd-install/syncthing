@@ -14,11 +14,11 @@ x install syncthing
 
 ## Code insight
 
-Total: **182,478** lines of code across **671** files in the top 5 languages.
+Total: **183,085** lines of code across **676** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 93,828 | 11,630 | 16,273 | 548 |
+| Go | 94,435 | 11,709 | 16,349 | 553 |
 | JavaScript | 40,167 | 22,378 | 7,584 | 37 |
 | Json | 27,170 | 0 | 0 | 58 |
 | Css | 10,614 | 182 | 325 | 13 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.2.1-rc.1` (2026-12-08)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-26
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 92,141 · **Forks**: 5,725 · **Open issues**: 6,040 · **Contributors**: 358
+- **Stars**: 92,207 · **Forks**: 5,727 · **Open issues**: 6,040 · **Contributors**: 358
 
 ## Totals (cumulative)
 
-- **Releases**: 493 · **Merged PRs**: 2970 · **Open PRs**: 14 · **Closed issues**: 5640 · **Open issues**: 400 · **Commits**: 8259
+- **Releases**: 493 · **Merged PRs**: 2972 · **Open PRs**: 8 · **Closed issues**: 5640 · **Open issues**: 400 · **Commits**: 8261
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 16 | 3 | 19 | 15 | 25 |
-| last60d | 2026-10-27 | 3 | 21 | 4 | 21 | 23 | 37 |
-| 90d | 2026-09-27 | 10 | 35 | 4 | 39 | 38 | 59 |
-| last180d | 2026-06-29 | 20 | 72 | 5 | 82 | 57 | 117 |
-| 360d | 2025-12-31 | 38 | 147 | 8 | 175 | 76 | 247 |
-| last720d | 2025-01-05 | 100 | 376 | 13 | 390 | 123 | 661 |
+| 30d | 2026-11-27 | 3 | 18 | 3 | 19 | 15 | 27 |
+| last60d | 2026-10-28 | 3 | 23 | 4 | 21 | 23 | 39 |
+| 90d | 2026-09-28 | 10 | 37 | 4 | 38 | 37 | 61 |
+| last180d | 2026-06-30 | 20 | 74 | 5 | 81 | 57 | 119 |
+| 360d | 2026-01-01 | 38 | 149 | 8 | 175 | 76 | 249 |
+| last720d | 2025-01-06 | 100 | 378 | 8 | 388 | 123 | 663 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for syncthing lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:55:58Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:53:33Z._
