@@ -14,11 +14,11 @@ x install syncthing
 
 ## 代码洞察
 
-合计: **183,101** 行代码（覆盖前 5 种语言、共 **676** 个文件）。
+合计: **183,207** 行代码（覆盖前 5 种语言、共 **678** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 94,435 | 11,709 | 16,349 | 553 |
+| Go | 94,541 | 11,730 | 16,364 | 555 |
 | JavaScript | 40,167 | 22,378 | 7,584 | 37 |
 | Json | 27,186 | 0 | 0 | 58 |
 | Css | 10,614 | 182 | 325 | 13 |
@@ -42,28 +42,28 @@ x install syncthing
 
 ## 发布
 
-- **最新版本**: `v2.2.1-rc.2` (2026-12-08)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v2.2.1-rc.3` (2026-12-08)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 35 个
 
 ## 流行度
 
-- **Star**: 92,289 · **Fork**: 5,734 · **开放 issue**: 6,042 · **贡献者**: 358
+- **Star**: 92,318 · **Fork**: 5,731 · **开放 issue**: 6,044 · **贡献者**: 358
 
 ## 累计统计
 
-- **发布数**: 494 · **已合并 PR**: 2972 · **开放 PR**: 8 · **已关闭 issue**: 5640 · **开放 issue**: 402 · **提交数**: 8265
+- **发布数**: 495 · **已合并 PR**: 2974 · **开放 PR**: 7 · **已关闭 issue**: 5643 · **开放 issue**: 401 · **提交数**: 8267
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 18 | 3 | 18 | 16 | 27 |
-| last60d | 2026-10-30 | 4 | 23 | 4 | 21 | 24 | 42 |
-| 90d | 2026-09-30 | 11 | 35 | 4 | 37 | 38 | 61 |
-| last180d | 2026-07-02 | 21 | 73 | 5 | 80 | 59 | 120 |
-| 360d | 2026-01-03 | 39 | 149 | 8 | 174 | 77 | 252 |
-| last720d | 2025-01-08 | 100 | 377 | 8 | 385 | 125 | 666 |
+| 30d | 2026-11-30 | 5 | 20 | 2 | 18 | 16 | 29 |
+| last60d | 2026-10-31 | 5 | 25 | 3 | 24 | 23 | 44 |
+| 90d | 2026-10-01 | 11 | 37 | 3 | 40 | 37 | 63 |
+| last180d | 2026-07-03 | 22 | 75 | 4 | 83 | 58 | 122 |
+| 360d | 2026-01-04 | 40 | 151 | 7 | 177 | 76 | 254 |
+| last720d | 2025-01-09 | 100 | 375 | 7 | 387 | 124 | 667 |
 
 ## Release 资产
 
@@ -105,25 +105,6 @@ x install syncthing
 | [syncthing_2.2.0_armel.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armel.deb) | 13.0 MiB | `other` |
 | [syncthing_2.2.0_armhf.deb](https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armhf.deb) | 13.0 MiB | `runtime/deb/armhf` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/syncthing) 上共有 **207** 个发行版报告此项目。**62** 个 ✅ 已是最新上游版本，**117** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.2.0` | ✅ latest |
-| Debian 14 | `2.2.0` | ✅ latest |
-| Debian 13 | `1.29.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.29.5` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.2` | ⚠️ outdated |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `2.2.0` | ✅ latest |
-| Fedora rawhide | `2.2.0` | ✅ latest |
-| Nix unstable | `2.2.0` | ✅ latest |
-| Void | `2.2.0` | ✅ latest |
-| Alpine edge | `2.1.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.2.0` | ✅ latest |
-
 ## 改进这些数据
 
 syncthing 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `syncthing` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -133,4 +114,4 @@ syncthing 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:13:47Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:32:33Z._
